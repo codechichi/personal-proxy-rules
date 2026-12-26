@@ -10,4 +10,10 @@ DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,hf.co
 
 # Downie
-DOMAIN, software.charliemonroe.net
+DOMAIN,software.charliemonroe.net
+
+# 憨憨
+DOMAIN-SUFFIX,hhanclub.net
+
+# 天枢
+DOMAIN-SUFFIX,https://dubhe.site/
